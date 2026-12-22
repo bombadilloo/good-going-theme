@@ -14,6 +14,10 @@ Hold den sådan: brug den kun som skabelon, ikke som arbejdsside.
 1. Frisk WordPress-installation (PHP 8.3 eller nyere, så Contact Form 7 kan opdateres).
 2. Installer All-in-One WP Migration og **importer** `.wpress`-filen.
 3. Log ind med Good Going-kontoen (samme som i basen).
+4. **Indstillinger → Permalinks → Gem ændringer** (to gange, som All-in-One WP Migration beder om),
+   ellers giver alle undersider 404.
+5. Slet eksportfilen fra basens **All-in-One WP Migration → Sikkerhedskopier**: den indeholder hele
+   sitet og kan hentes af alle, der kender adressen.
 
 ## 3. Grundopsætning
 
