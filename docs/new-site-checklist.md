@@ -6,8 +6,8 @@ Hold den sådan: brug den kun som skabelon, ikke som arbejdsside.
 
 ## 1. Eksporter basen
 
-1. **Elementor → Værktøjer → Ryd filer og data** (*Clear Files & Data*).
-2. **All-in-One WP Migration → Eksporter → Fil.** Gem `.wpress`-filen.
+1. **All-in-One WP Migration → Eksporter → Fil.** Gem `.wpress`-filen.
+   (Elementors filer behøver ikke ryddes først: Good WP gør det på den nye side.)
 
 ## 2. Opret siden hos kundens hosting
 
@@ -20,7 +20,8 @@ Hold den sådan: brug den kun som skabelon, ikke som arbejdsside.
 1. **Indstillinger → Generelt:** webstedstitel, slogan og **administrator-e-mail = kundens adresse**
    (alle formularer sender dertil).
 2. Good WP registrerer den nye adresse ved første sidevisning: nulstiller hemmelige nøgler, rydder Elementors
-   filer og viser en note med link hertil. Ser noget forkert ud, så kør **Elementor → Værktøjer → Ryd filer og data**.
+   filer (også de lokale kopier af Google Fonts) og viser en note med link hertil.
+   Bemærk: Elementors egen knap *Ryd filer og data* rydder **ikke** skrifttypekopierne; det gør *Erstat URL* derimod.
 3. **Elementor → Licens:** aktiver Elementor Pro for domænet, og opdater Elementor Pro.
 4. **WP Mail SMTP:** opsæt afsendelse for kundens domæne (hostens SMTP eller en udbyder), og send en testmail.
 5. **Udseende → Tilpas → Virksomhedsoplysninger:** firmanavn, adresse, telefon, CVR, farver og skrifttyper.
